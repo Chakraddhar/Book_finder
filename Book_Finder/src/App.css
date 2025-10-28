@@ -1,0 +1,117 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background-color: #f4f4f4;
+}
+
+/* Navbar */
+.nav-bar {
+  background-color: #222;
+  color: white;
+  padding: 1rem;
+  text-align: center;
+}
+
+.nav-icon {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 1.2rem;
+  margin: 0 15px;
+}
+
+.nav-icon:hover {
+  text-decoration: underline;
+}
+
+/* Main Section */
+.browse-books {
+  text-align: center;
+  padding: 20px;
+}
+
+/* Search Bar */
+.search-input {
+  width: 300px;
+  padding: 8px;
+  margin: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+/* Book List Layout */
+.bookList {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+/* Book Card */
+.books-card {
+  width: 200px;
+  padding: 10px;
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s;
+}
+
+.books-card:hover {
+  transform: scale(1.05);
+}
+
+.book-cover {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+.book-details {
+  text-align: center;
+}
+
+/* Book Details Page */
+.book-detail {
+  text-align: center;
+  padding: 20px;
+}
+
+/* Responsive Design */
+
+/* Tablet view */
+@media (max-width: 768px) {
+  .search-input {
+    width: 80%;
+  }
+
+  .books-card {
+    width: 45%;
+  }
+}
+
+/* Mobile view */
+@media (max-width: 480px) {
+  .nav-bar {
+    font-size: 1rem;
+    padding: 0.5rem;
+  }
+
+  .nav-icon {
+    font-size: 1rem;
+    margin: 0 8px;
+  }
+
+  .search-input {
+    width: 90%;
+  }
+
+  .books-card {
+    width: 90%;
+  }
+
+  .bookList {
+    flex-direction: column;
+    align-items: center;
+  }
+}
